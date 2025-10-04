@@ -1,0 +1,4 @@
+com\mycompany\hospitalpatientrecordsystem\Hospital.class
+com\mycompany\hospitalpatientrecordsystem\HospitalBlock.class
+com\mycompany\hospitalpatientrecordsystem\EmergencyPatient.class
+com\mycompany\hospitalpatientrecordsystem\Patient.class
